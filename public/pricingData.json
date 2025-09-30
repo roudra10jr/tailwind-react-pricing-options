@@ -1,0 +1,55 @@
+[
+	{
+		"id": "plan_basic_001",
+		"name": "Basic Plan",
+		"price": "$30/month",
+		"billingCycle": "monthly",
+		"description": "Best for beginners who need essentials",
+		"features": [
+			"Access to gym floor & equipment (all opening hours)",
+			"Free orientation session with a trainer (1x)",
+			"Locker room & shower access",
+			"Access to cardio, weights & stretching zones",
+			"Member discounts on supplements (5%)",
+			"Free Wi-Fi access",
+			"Access to weekend workout challenges"
+		]
+	},
+	{
+		"id": "plan_standard_002",
+		"name": "Standard Plan",
+		"price": "$50/month",
+		"popular": "true",
+		"billingCycle": "monthly",
+		"description": "Most popular – balance of value & variety",
+		"features": [
+			"Everything in Basic",
+			"Unlimited group fitness classes (Yoga, HIIT, Spin, etc.)",
+			"2 free guest passes/month",
+			"Body composition & fitness assessment (quarterly)",
+			"Access to sauna & recovery zone",
+			"Member discounts on supplements (10%)",
+			"Priority locker access",
+			"Monthly wellness seminar access"
+		]
+	},
+	{
+		"id": "plan_premium_003",
+		"name": "Premium Plan",
+		"price": "$80/month",
+		"billingCycle": "monthly",
+		"description": "For those who want the full experience",
+		"features": [
+			"Everything in Standard",
+			"4 personal training sessions/month",
+			"Nutrition & meal plan consultation",
+			"Priority booking for classes & events",
+			"Free branded gym gear (shirt or shaker bottle upon signup)",
+			"Unlimited guest passes",
+			"Member discounts on supplements (15%)",
+			"Exclusive access to VIP lounge",
+			"One free sports massage/month",
+			"Access to premium online workout library"
+		]
+	}
+]
